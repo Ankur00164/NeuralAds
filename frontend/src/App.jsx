@@ -15,7 +15,7 @@ import CampaignTable from "./components/CampaignTable.jsx";
 import SpendChart from "./components/SpendChart.jsx";
 import InsightPanel from "./components/InsightPanel.jsx";
 
-const API = "http://localhost:8000";
+const API = "https://neuralands-api.onrender.com";
 
 export default function App() {
   const [campaigns, setCampaigns] = useState([]);
